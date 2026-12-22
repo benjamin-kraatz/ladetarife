@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "updated": "2026-12-22",
+  "tariffs": [
+    {"id": "acv-ladetarif", "provider": "ACV", "name": "Ladetarif", "operators": ["EnBW"], "url": "https://www.acv.de/leistungen/ladekarte", "checked": "2026-12-22", "confirmed": true, "note": "Für ACV-Mitglieder. Bei anderen Betreibern kostet es je nach Säule 54 bis 89 ct/kWh.", "prices": [
+      {"ac": 0.44, "dc": 0.44, "monthlyFee": 3.99}
+    ]},
+    {"id": "adac-e-charge", "provider": "ADAC", "name": "e-Charge", "operators": ["Aral pulse"], "url": "https://www.adac.de/rund-ums-fahrzeug/e-angebote/ladekarte/", "checked": "2026-12-22", "confirmed": true, "note": "Für ADAC-Mitglieder, in der App von Aral pulse.", "prices": [
+      {"ac": 0.55, "dc": 0.55, "otherAC": 0.75, "otherDC": 0.75},
+      {"from": "2027-01-01", "ac": 0.52, "dc": 0.52, "otherAC": 0.75, "otherDC": 0.75}
+    ]},
+    {"id": "allego-direkt", "provider": "Allego", "name": "Ohne Vertrag", "operators": ["Allego"], "url": "https://www.allego.eu/de/preisgestaltung/", "checked": "2026-12-22", "confirmed": true, "note": "Bis 50 kW 66 ct/kWh. AC kostet je nach Säule 48 bis 60 ct/kWh.", "prices": [
+      {"dc": 0.76}
+    ]},
+    {"id": "allego-smart", "provider": "Allego", "name": "Smart", "operators": ["Allego"], "url": "https://www.allego.eu/de/preisgestaltung/", "checked": "2026-12-22", "confirmed": true, "note": "AC kostet je nach Säule 48 bis 60 ct/kWh.", "prices": [
+      {"dc": 0.59}
+    ]},
+    {"id": "allego-plus", "provider": "Allego", "name": "Plus", "operators": ["Allego"], "url": "https://www.allego.eu/de/preisgestaltung/", "checked": "2026-12-22", "confirmed": true, "note": "AC kostet je nach Säule 48 bis 60 ct/kWh.", "prices": [
+      {"dc": 0.39, "monthlyFee": 9.99}
+    ]},
+    {"id": "aral-klassik", "provider": "Aral pulse", "name": "Klassik", "operators": ["Aral pulse"], "url": "https://www.aral.de/de/global/retail/pulse/tarife-bezahlmethoden.html", "checked": "2026-12-22", "confirmed": true, "note": "An Säulen bis 50 kW ist DC 10 ct/kWh günstiger.", "prices": [
+      {"ac": 0.47, "dc": 0.62, "otherAC": 0.59, "otherDC": 0.79},
+      {"from": "2027-01-01", "ac": 0.44, "dc": 0.59, "otherAC": 0.59, "otherDC": 0.79}
+    ]},
+    {"id": "aral-extra", "provider": "Aral pulse", "name": "Extra", "operators": ["Aral pulse"], "url": "https://www.aral.de/de/global/retail/pulse/tarife-bezahlmethoden.html", "checked": "2026-12-22", "confirmed": true, "note": "An Säulen bis 50 kW ist DC 8 ct/kWh günstiger.", "prices": [
+      {"ac": 0.41, "dc": 0.54, "otherAC": 0.59, "otherDC": 0.79, "monthlyFee": 2.99},
+      {"from": "2027-01-01", "ac": 0.38, "dc": 0.51, "otherAC": 0.59, "otherDC": 0.79, "monthlyFee": 2.99}
+    ]},
+    {"id": "eon-more", "provider": "E.ON", "name": "Drive More", "operators": ["E.ON Drive"], "url": "https://www.eon.de/de/pk/e-mobility/unterwegs.html", "checked": "2026-12-19", "confirmed": false, "prices": [
+      {"ac": 0.5, "dc": 0.55, "monthlyFee": 4.99}
+    ]},
+    {"id": "electra-app", "provider": "Electra", "name": "App ohne Abo", "operators": ["Electra Germany"], "url": "https://www.go-electra.com/de/price/", "checked": "2026-10-29", "confirmed": false, "prices": [
+      {"dc": 0.54}
+    ]},
+    {"id": "electra-essential", "provider": "Electra", "name": "Electra+ Essential", "operators": ["Electra Germany"], "url": "https://www.go-electra.com/de/electra-plus/", "checked": "2026-10-29", "confirmed": false, "prices": [
+      {"dc": 0.44, "monthlyFee": 1.99}
+    ]},
+    {"id": "electra-smart", "provider": "Electra", "name": "Electra+ Smart", "operators": ["Electra Germany"], "url": "https://www.go-electra.com/de/electra-plus/", "checked": "2026-10-29", "confirmed": false, "prices": [
+      {"dc": 0.34, "monthlyFee": 4.99}
+    ]},
+    {"id": "elli-enbw-boost", "provider": "Elli", "name": "EnBW Boost", "operators": ["EnBW"], "url": "https://www.elli.eco/de/privatkunden/produkte/ladetarife", "checked": "2026-12-22", "confirmed": true, "note": "Bei anderen Betreibern hängt der Preis von der Säule ab.", "prices": [
+      {"ac": 0.54, "dc": 0.54, "monthlyFee": 3.99}
+    ]},
+    {"id": "elli-ionity-ultra", "provider": "Elli", "name": "IONITY Ultra", "operators": ["IONITY"], "url": "https://www.elli.eco/de/privatkunden/produkte/ladetarife", "checked": "2026-12-22", "confirmed": true, "note": "Bei anderen Betreibern hängt der Preis von der Säule ab.", "prices": [
+      {"dc": 0.42, "monthlyFee": 11.99}
+    ]},
+    {"id": "elli-premium", "provider": "Elli", "name": "Premium", "operators": ["IONITY"], "url": "https://www.elli.eco/de/privatkunden/produkte/ladetarife", "checked": "2026-12-22", "confirmed": true, "note": "Sonst meist AC 52 und DC 69 ct/kWh, bei ausgewählten Partnern 55 ct/kWh.", "prices": [
+      {"dc": 0.48, "monthlyFee": 17.99}
+    ]},
+    {"id": "enbw-s", "provider": "EnBW", "name": "mobility+ S", "operators": ["EnBW"], "url": "https://www.enbw.com/elektromobilitaet/produkte/ladetarife", "checked": "2026-12-22", "confirmed": true, "note": "Bei anderen Betreibern kostet es je nach Säule 54 bis 89 ct/kWh.", "prices": [
+      {"ac": 0.56, "dc": 0.56},
+      {"from": "2026-12-15", "ac": 0.54, "dc": 0.54}
+    ]},
+    {"id": "enbw-m", "provider": "EnBW", "name": "mobility+ M", "operators": ["EnBW"], "url": "https://www.enbw.com/elektromobilitaet/produkte/ladetarife", "checked": "2026-12-22", "confirmed": true, "note": "Bei anderen Betreibern kostet es je nach Säule 54 bis 89 ct/kWh.", "prices": [
+      {"ac": 0.46, "dc": 0.46, "monthlyFee": 5.99},
+      {"from": "2026-12-15", "ac": 0.44, "dc": 0.44, "monthlyFee": 5.99}
+    ]},
+    {"id": "enbw-l", "provider": "EnBW", "name": "mobility+ L", "operators": ["EnBW"], "url": "https://www.enbw.com/elektromobilitaet/produkte/ladetarife", "checked": "2026-12-22", "confirmed": true, "note": "Bei anderen Betreibern kostet es je nach Säule 54 bis 89 ct/kWh.", "prices": [
+      {"ac": 0.39, "dc": 0.39, "monthlyFee": 11.99},
+      {"from": "2026-12-15", "ac": 0.37, "dc": 0.37, "monthlyFee": 11.99}
+    ]},
+    {"id": "enercity-fix", "provider": "enercity", "name": "easyGo FixLaden", "operators": ["enercity"], "url": "https://www.enercity.de/privatkunden/produkte/elektromobilitaet/easygo", "checked": "2026-12-22", "confirmed": true, "note": "Bei Partnern steht der Preis in der App von enercity.", "prices": [
+      {"ac": 0.47, "dc": 0.57},
+      {"from": "2027-01-01", "ac": 0.49, "dc": 0.59}
+    ]},
+    {"id": "enercity-smart", "provider": "enercity", "name": "easyGo SmartLaden", "operators": ["enercity"], "url": "https://www.enercity.de/privatkunden/produkte/elektromobilitaet/easygo", "checked": "2026-12-22", "confirmed": true, "note": "Bei Partnern steht der Preis in der App von enercity.", "prices": [
+      {"ac": 0.42, "dc": 0.52, "monthlyFee": 5.99},
+      {"from": "2027-01-01", "ac": 0.44, "dc": 0.54, "monthlyFee": 5.99}
+    ]},
+    {"id": "entega-ladekarte", "provider": "ENTEGA", "name": "Ladekarte", "operators": ["Entega Plus"], "url": "https://www.entega.de/elektromobilitaet/ladekarte/", "checked": "2026-12-22", "confirmed": true, "note": "An Säulen mit 50 kW kostet DC 52 ct/kWh. Einmalig 10 € für die Aktivierung.", "prices": [
+      {"ac": 0.49, "dc": 0.55}
+    ]},
+    {"id": "ewe-go", "provider": "EWE Go", "name": "Ladetarif", "operators": ["EWE Go"], "url": "https://www.ewe-go.de/ladetarif/", "checked": "2026-12-22", "confirmed": true, "prices": [
+      {"ac": 0.52, "dc": 0.52, "otherAC": 0.62, "otherDC": 0.62}
+    ]},
+    {"id": "fastned-standard", "provider": "Fastned", "name": "Standard", "operators": ["Fastned"], "url": "https://www.fastnedcharging.com/de/laden/tarife", "checked": "2026-12-22", "confirmed": true, "prices": [
+      {"dc": 0.69}
+    ]},
+    {"id": "fastned-gold", "provider": "Fastned", "name": "Gold Member", "operators": ["Fastned"], "url": "https://www.fastnedcharging.com/de/laden/tarife", "checked": "2026-12-22", "confirmed": true, "note": "Die Grundgebühr ist bis 31. Januar 2027 halbiert.", "prices": [
+      {"dc": 0.49, "monthlyFee": 5.99}
+    ]},
+    {"id": "henw-basis", "provider": "Hamburger Energiewerke", "name": "Basis", "operators": ["HEnW-Mobil", "Hamburger Energiewerke"], "url": "https://www.hamburger-energiewerke.de/e-mobilitaet/private-e-mobilitaet/ladestromtarife", "checked": "2026-12-22", "confirmed": true, "note": "Ladekarte einmalig 9,99 €.", "prices": [
+      {"ac": 0.59, "dc": 0.69, "otherAC": 0.65, "otherDC": 0.75}
+    ]},
+    {"id": "henw-plus", "provider": "Hamburger Energiewerke", "name": "Plus", "operators": ["HEnW-Mobil", "Hamburger Energiewerke"], "url": "https://www.hamburger-energiewerke.de/e-mobilitaet/private-e-mobilitaet/ladestromtarife", "checked": "2026-12-22", "confirmed": true, "note": "Ladekarte einmalig 4,99 €.", "prices": [
+      {"ac": 0.49, "dc": 0.59, "otherAC": 0.65, "otherDC": 0.75, "monthlyFee": 4.99}
+    ]},
+    {"id": "henw-kombi-smart", "provider": "Hamburger Energiewerke", "name": "Kombi Smart", "operators": ["HEnW-Mobil", "Hamburger Energiewerke"], "url": "https://www.hamburger-energiewerke.de/e-mobilitaet/private-e-mobilitaet/ladestromtarife", "checked": "2026-12-22", "confirmed": true, "note": "Für Ökostrom-Kunden der Hamburger Energiewerke.", "prices": [
+      {"ac": 0.49, "dc": 0.59, "otherAC": 0.65, "otherDC": 0.75}
+    ]},
+    {"id": "ionity-direct", "provider": "IONITY", "name": "Direct", "operators": ["IONITY"], "url": "https://www.ionity.eu/de/abonnements", "checked": "2026-12-22", "confirmed": true, "note": "Ohne App und Abo. An einzelnen Säulen kann es mehr kosten.", "prices": [
+      {"dc": 0.72}
+    ]},
+    {"id": "ionity-app", "provider": "IONITY", "name": "App", "operators": ["IONITY"], "url": "https://www.ionity.eu/de/abonnements", "checked": "2026-12-22", "confirmed": true, "note": "Ohne Abo. An einzelnen Säulen kann es mehr kosten.", "prices": [
+      {"dc": 0.68}
+    ]},
+    {"id": "ionity-motion", "provider": "IONITY", "name": "Motion", "operators": ["IONITY"], "url": "https://www.ionity.eu/de/abonnements", "checked": "2026-12-22", "confirmed": true, "note": "An einzelnen Säulen kann es mehr kosten.", "prices": [
+      {"dc": 0.51, "monthlyFee": 5.99}
+    ]},
+    {"id": "ionity-motion-365", "provider": "IONITY", "name": "Motion 365", "operators": ["IONITY"], "url": "https://www.ionity.eu/de/abonnements", "checked": "2026-12-22", "confirmed": true, "note": "Jahresabo für 59,99 €, zurzeit 49,99 €. Die Grundgebühr ist auf Monate umgerechnet.", "prices": [
+      {"dc": 0.53, "monthlyFee": 5.0}
+    ]},
+    {"id": "ionity-power", "provider": "IONITY", "name": "Power", "operators": ["IONITY"], "url": "https://www.ionity.eu/de/abonnements", "checked": "2026-12-22", "confirmed": true, "note": "An einzelnen Säulen kann es mehr kosten.", "prices": [
+      {"dc": 0.41, "monthlyFee": 11.99}
+    ]},
+    {"id": "ionity-power-365", "provider": "IONITY", "name": "Power 365", "operators": ["IONITY"], "url": "https://www.ionity.eu/de/abonnements", "checked": "2026-12-22", "confirmed": true, "note": "Jahresabo für 119,99 €, zurzeit 99,99 €. Die Grundgebühr ist auf Monate umgerechnet.", "prices": [
+      {"dc": 0.42, "monthlyFee": 10.0}
+    ]},
+    {"id": "jet-strom", "provider": "JET", "name": "Ohne Vertrag", "operators": ["JET Tankstellen"], "url": "https://www.jet.de/jetstrom", "checked": "2026-12-22", "confirmed": true, "note": "Zahlung mit Karte an der Säule.", "prices": [
+      {"dc": 0.49}
+    ]},
+    {"id": "kaufland-app", "provider": "Kaufland", "name": "Kaufland-App", "operators": ["Kaufland"], "url": "https://filiale.kaufland.de/service/e-ladestationen.html", "checked": "2026-12-22", "confirmed": true, "note": "Ab 150 kW kostet DC 3 ct/kWh mehr.", "prices": [
+      {"ac": 0.29, "dc": 0.44},
+      {"from": "2027-01-01", "ac": 0.27, "dc": 0.42}
+    ]},
+    {"id": "lidl-plus", "provider": "Lidl", "name": "Lidl Plus", "operators": ["Lidl"], "url": "https://www.lidl.de/c/e-ladesaeulen/s10007751", "checked": "2026-12-22", "confirmed": true, "note": "An besonders schnellen Säulen (HPC) kostet DC 47 ct/kWh.", "prices": [
+      {"ac": 0.29, "dc": 0.44}
+    ]},
+    {"id": "maingau-normal", "provider": "MAINGAU", "name": "Autostrom", "operators": ["MAINGAU Energie", "Berliner Stadtwerke", "IONITY", "JET Tankstellen", "Kaufland", "Lidl", "TankE", "Vattenfall"], "url": "https://www.maingau-energie.de/e-mobilitaet/autostrom", "checked": "2026-12-22", "confirmed": true, "note": "Gilt auch bei weiteren Betreibern. Sonst je nach Betreiber 72 oder 82 ct/kWh. Bei IONITY ist DC bis 14. Januar 2027 3 ct/kWh günstiger.", "prices": [
+      {"ac": 0.52, "dc": 0.62}
+    ]},
+    {"id": "maingau-vorteil", "provider": "MAINGAU", "name": "Autostrom Vorteilspreis", "operators": ["MAINGAU Energie", "Berliner Stadtwerke", "IONITY", "JET Tankstellen", "Kaufland", "Lidl", "TankE", "Vattenfall"], "url": "https://www.maingau-energie.de/e-mobilitaet/autostrom", "checked": "2026-12-22", "confirmed": true, "note": "Für Strom- und Gaskunden von MAINGAU. Sonst je nach Betreiber 62 oder 82 ct/kWh. Bei IONITY ist DC bis 14. Januar 2027 3 ct/kWh günstiger.", "prices": [
+      {"ac": 0.42, "dc": 0.52}
+    ]},
+    {"id": "mer-connect", "provider": "Mer", "name": "Mer Connect", "operators": ["MER Germany"], "url": "https://de.mer.eco/ladeinfrastruktur-fuer-elektrofahrzeuge/wie-funktioniert-es/", "checked": "2026-12-22", "confirmed": true, "note": "An Säulen bis 75 kW kostet DC 57 ct/kWh.", "prices": [
+      {"ac": 0.49, "dc": 0.69}
+    ]},
+    {"id": "mvv-classic", "provider": "MVV", "name": "eMotion Classic", "operators": ["MVV Energie"], "url": "https://www.mvv.de/e-mobilitaet/emotion-app", "checked": "2026-12-19", "confirmed": false, "note": "An Säulen unter 100 kW kostet DC 51 ct/kWh.", "prices": [
+      {"ac": 0.46, "dc": 0.56}
+    ]},
+    {"id": "mvv-plus", "provider": "MVV", "name": "eMotion Plus", "operators": ["MVV Energie"], "url": "https://www.mvv.de/e-mobilitaet/emotion-app", "checked": "2026-12-20", "confirmed": false, "note": "Für Stromkunden der MVV. An Säulen unter 100 kW kostet DC 46 ct/kWh.", "prices": [
+      {"ac": 0.41, "dc": 0.5}
+    ]},
+    {"id": "shell-basic", "provider": "Shell Recharge", "name": "Basic", "operators": ["Shell Deutschland"], "url": "https://www.shell.de/laden/ladetarife-fuer-ihr-elektroauto.html", "checked": "2026-12-19", "confirmed": false, "note": "DC kostet je nach Tageszeit und Säule 52 bis 62 ct/kWh.", "prices": [
+      {"ac": 0.52, "sessionFee": 0.35}
+    ]},
+    {"id": "shell-e-deal", "provider": "Shell Recharge", "name": "e-Deal", "operators": ["Shell Deutschland"], "url": "https://www.shell.de/laden/ladetarife-fuer-ihr-elektroauto.html", "checked": "2026-12-19", "confirmed": false, "note": "DC kostet je nach Tageszeit und Säule 39 bis 47 ct/kWh.", "prices": [
+      {"ac": 0.39, "monthlyFee": 5.99}
+    ]},
+    {"id": "swm-flex", "provider": "SWM", "name": "Flex", "operators": ["Stadtwerke München", "SWM Mobilität"], "url": "https://www.swm.de/elektromobilitaet/oeffentliche-ladestationen/ladekarte-e-auto", "checked": "2026-12-22", "confirmed": true, "note": "Ladekarte einmalig 11,90 €.", "prices": [
+      {"ac": 0.49, "dc": 0.69, "otherAC": 0.59, "otherDC": 0.79}
+    ]},
+    {"id": "swm-komfort", "provider": "SWM", "name": "Komfort", "operators": ["Stadtwerke München", "SWM Mobilität"], "url": "https://www.swm.de/elektromobilitaet/oeffentliche-ladestationen/ladekarte-e-auto", "checked": "2026-12-22", "confirmed": true, "note": "Ladekarte einmalig 6,90 €.", "prices": [
+      {"ac": 0.44, "dc": 0.64, "otherAC": 0.54, "otherDC": 0.74, "monthlyFee": 4.95}
+    ]},
+    {"id": "swm-pro", "provider": "SWM", "name": "Pro", "operators": ["Stadtwerke München", "SWM Mobilität"], "url": "https://www.swm.de/elektromobilitaet/oeffentliche-ladestationen/ladekarte-e-auto", "checked": "2026-12-22", "confirmed": true, "prices": [
+      {"ac": 0.42, "dc": 0.54, "otherAC": 0.52, "otherDC": 0.64, "monthlyFee": 14.95}
+    ]},
+    {"id": "vattenfall-incharge", "provider": "Vattenfall", "name": "InCharge", "operators": ["Vattenfall"], "url": "https://incharge.vattenfall.de/unser-netzwerk/ladekarte", "checked": "2026-12-22", "confirmed": true, "note": "DC kostet je nach Standort 44 oder 49 ct/kWh.", "prices": [
+      {"ac": 0.47}
+    ]},
+    {"id": "yello-autostrom-mobile", "provider": "Yello", "name": "Autostrom Mobile", "operators": ["EnBW"], "url": "https://www.yello.de/autostrom/unterwegs-laden/", "checked": "2026-12-22", "confirmed": true, "note": "Für Kunden von Yello. Bei anderen Betreibern kostet es je nach Säule 54 bis 89 ct/kWh.", "prices": [
+      {"ac": 0.46, "dc": 0.46}
+    ]}
+  ]
+}
